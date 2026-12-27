@@ -1,0 +1,25 @@
+{"workspace":
+ {"workspaceId": "beam-cli-project",
+  "toolchain":
+  "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "root": "/home/yoshiaki/devel/lean-beam-lab/core/NcmBeam",
+  "plugin":
+  "/home/yoshiaki/.elan/toolchains/leanprover--lean4---v4.37.1/lib/lean-beam/libbeam_Beam_LSP.so",
+  "leanCmd":
+  "/home/yoshiaki/.elan/toolchains/leanprover--lean4---v4.37.1/bin/lean",
+  "bundleId":
+  "47972ef6acf9e177dcf8d60f368a795b:9436e153d1826b2245f5ca2c030220f6e50cc7098943a4f524e51a2ca55372c9"},
+ "startedAt": "2026-12-27T08:30:35Z",
+ "schemaVersion": 5,
+ "port": 44781,
+ "pid": 38313,
+ "ownerPid": 38309,
+ "lifecycle": "live",
+ "installationRoot":
+ "/home/yoshiaki/.elan/toolchains/leanprover--lean4---v4.37.1",
+ "daemonId": "965238033903-3068540312249-10709941506689807986",
+ "daemonBin":
+ "/home/yoshiaki/.elan/toolchains/leanprover--lean4---v4.37.1/bin/beam-daemon",
+ "configHash": "9652380339039321235",
+ "capability":
+ "775e72d4cd6cb0a6de0bc4f00bdbcc67e3e664d010872ae7228867f609f0bd8b"}
