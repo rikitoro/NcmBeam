@@ -1,2 +1,5 @@
 /.lake
 /.beam/
+# Python
+__pycache__/
+*.pyc
